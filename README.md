@@ -1,0 +1,1 @@
+# TugasAi_MadeGedeMarlonBaswaraDarma2502020535
